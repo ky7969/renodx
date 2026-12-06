@@ -35,4 +35,4 @@ update the CSVs and regenerate.
 - In-game Brightness/Contrast/Gamma is bypassed in HDR modes; use Game Brightness.
 - In-game Motion Blur samples a half-resolution 8-bit copy and clips HDR; the addon asks users to
   disable it.
-- The CAS upscale path is a line-by-line port of the game's shader; verify it if CAS output looks wrong.
+- The CAS (FidelityFX) upscale path is a line-by-line port of the game's shader; tested in game.
